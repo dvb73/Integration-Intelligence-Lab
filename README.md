@@ -11,3 +11,20 @@ Current focus:
 - AI-generated architecture documentation
 - Impact analysis
 - Integration modernization
+
+File structure
+├── cases
+│   ├── openapi-petstore
+│   ├── mule-customer-api
+│   └── camel-patterns
+│
+├── prompts
+│   ├── architect-analysis.md
+│   └── risk-analysis.md
+│
+├── outputs
+│   ├── openapi-petstore
+│   ├── mule-customer-api
+│   └── camel-patterns
+│
+└── README.md
