@@ -13,6 +13,7 @@ Current focus:
 - Integration modernization
 
 File structure
+```
 ├── cases
 │   ├── openapi-petstore
 │   ├── mule-customer-api
@@ -28,3 +29,4 @@ File structure
 │   └── camel-patterns
 │
 └── README.md
+```
