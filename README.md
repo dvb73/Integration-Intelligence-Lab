@@ -6,11 +6,12 @@ document and modernize enterprise integrations.
 Status:
 Experimentation phase.
 
-Current focus:
-- Integration discovery
-- AI-generated architecture documentation
-- Impact analysis
-- Integration modernization
+Planning
+Fase 1 - Canonical Migration Specification
+Fase 2 - AI Extractie
+Fase 3 - Prrof of usability
+Fase 4 - Commercial pilot
+
 
 File structure
 ```
