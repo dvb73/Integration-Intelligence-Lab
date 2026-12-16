@@ -7,11 +7,12 @@ Status:
 Experimentation phase.
 
 Planning
+```
 Fase 1 - Canonical Migration Specification
 Fase 2 - AI Extractie
 Fase 3 - Prrof of usability
 Fase 4 - Commercial pilot
-
+```
 
 File structure
 ```
