@@ -16,6 +16,8 @@ Fase 4 - Commercial pilot
 
 File structure
 ```
+├── canonical-model
+│   ├── canonical-migration-model-v0.1.md
 ├── cases
 │   ├── openapi-petstore
 │   ├── mule-customer-api
@@ -25,7 +27,7 @@ File structure
 │   ├── architect-analysis.md
 │   └── risk-analysis.md
 │
-├── outputs
+├── results
 │   ├── openapi-petstore
 │   ├── mule-customer-api
 │   └── camel-patterns
